@@ -2,7 +2,7 @@
 
 Canonical machine source: `research_registry/dukascopy_fx_cash/index.json`.
 
-Registered studies: **4**.
+Registered studies: **5**.
 
 | Study ID | Date | Family | Question / title | Disposition | Holdout | Assurance | Source |
 |---|---|---|---|---|---|---|---|
@@ -10,6 +10,7 @@ Registered studies: **4**.
 | `DFXC-20260806-001-quarters-ten-pair` | 2026-08-06 | quarters_theory | Quarters Theory ten-pair Stage-1 universe confirmation | `REJECT_MECHANISM` | `UNOPENED` | `ARITHMETIC_AUDIT_RECORDED` | `agent/quarters-theory-universe` @ `3dfb4d36` |
 | `DFXC-20260807-001-pivot-target-reversal` | 2026-08-07 | pivot_levels | Classic pivot levels — target, stall and reversal falsification | `REJECT_MECHANISM` | `UNOPENED` | `PASS` | `agent/pivot-level-target-reversal` @ `22c8192f` |
 | `DFXC-20260807-002-pivot-spatial-zone` | 2026-08-07 | pivot_levels | Classic pivot spatial-zone follow-up | `PROMOTE_TO_HOLDOUT_CONFIRMATION` | `UNOPENED` | `PASS` | `agent/pivot-spatial-zone-followup` @ `59515ee9` |
+| `DFXC-20261219-001-ict-ny` | 2026-12-19 | ict_ny | NY SMT and inverse gap retrace on EURUSD | `REJECT_NO_INCREMENTAL_VALUE` | `UNOPENED` | `SELF_CHECK_ONLY` | `research/ict-ny-cache-audit` @ `b73671c2` |
 
 ## Reading rule
 
