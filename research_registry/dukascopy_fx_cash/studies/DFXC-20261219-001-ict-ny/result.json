@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "study_id": "DFXC-20261219-001-ict-ny",
+  "scientific_disposition": "REJECT_NO_INCREMENTAL_VALUE",
+  "decision": "STOP_NO_PROMOTION",
+  "summary": "No promotion. Net R per trade was negative in both windows. SMT failed to add clear validation value. No parameter rescue.",
+  "primary_findings": [
+    "Development 382 trades -0.0688R. Validation 111 trades -0.1156R with 95% interval [-0.3036,0.0708]. Reversed difference interval spans zero.",
+    "28 of 139 validation cases excluded for minute coverage. Post hoc relaxed coverage 138 trades -0.1666R.",
+    "Exploratory paired daily differences versus no SMT -0.0202R, no H1 +0.0310R, no IFVG +0.1059R. Different opportunity counts and swing stop confound attribution."
+  ],
+  "limitations": [
+    "Coverage selection uses future quote availability. M5 may include partial minutes. Costs assumed. No Pine runtime parity or independent review. No cross-pair generalization."
+  ],
+  "evidence": [
+    {
+      "repository": "market-predictions/dtr",
+      "ref": "research/ict-ny-cache-audit",
+      "commit_sha": "94770b8353abf672b971c33fede64b4438ee7294",
+      "path": "research/ict_ny/results.txt"
+    }
+  ],
+  "holdout": {
+    "state_after": "UNOPENED",
+    "opened_in_this_study": false
+  },
+  "assurance": {
+    "status": "SELF_CHECK_ONLY"
+  }
+}
