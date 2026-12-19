@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "study_id": "DFXC-20261219-001-ict-ny",
+  "title": "NY SMT and inverse gap retrace on EURUSD",
+  "lifecycle_status": "REJECTED",
+  "dataset": {
+    "canonical_name": "Dukascopy FX Cash",
+    "dataset_id": "dukascopy_fx_cash_m1_bid_ask_v1",
+    "pairs": [
+      "EURUSD",
+      "GBPUSD"
+    ],
+    "base_timeframe": "M1",
+    "quote_sides": [
+      "BID",
+      "ASK"
+    ],
+    "timezone": "UTC",
+    "price_basis": "Synchronized active BID bars, side-specific execution",
+    "windows": {
+      "development": "2015-2019",
+      "internal_validation": "2020-2021",
+      "protected_holdout": "2022-2025"
+    }
+  },
+  "source": {
+    "repository": "market-predictions/dtr",
+    "ref": "research/ict-ny-cache-audit",
+    "commit_sha": "b73671c294dd7de29142ec5c7d5e6ffd318b9a53",
+    "paths": [
+      "research/ict_ny/PLAN.md",
+      "research/ict_ny/study.py",
+      "research/ict_ny/check.py"
+    ]
+  },
+  "holdout": {
+    "state": "UNOPENED",
+    "opened_in_this_study": false,
+    "protected_window": "2022-2025"
+  },
+  "hypotheses": {
+    "market_question": "Does intermarket divergence plus an inverted gap retest predict profitable NY reversals?",
+    "null": "Mean net R <= 0",
+    "alternative": "Positive mean and advantage over reversed entries"
+  },
+  "method": {
+    "primary_endpoint": "Net R per trade",
+    "controls": "Reverse, omit SMT, H1 or gap trigger",
+    "plan_commit": "ac542f2d9938abe61c641969e802bc92537d3528",
+    "contract": "# DFXC-20261219-001-ict-ny • EURUSD with GBPUSD\n\nNew mechanism after index review (quarters and pivots only). Independent reconstruction of market-predictions/ict-ny-smt-ifvg-pine-v6 at 6e2ec6d70e66f9634726d647ae0f562be38038dc. No tuning. Development 2015–19, fixed temporal validation 2020–21. Protected 2022–25 unopened. Exclude 2026.\n\nUse active synchronized BID M5, H1 previous close vs EMA20 and previous three-hour range as in source, HLC3 BID volume VWAP reset 17 NY. First qualifying 09:35–10:55 NY bar per day, skip conflicts. Confirm pivots after 3 bars, SMT age <=25, gap >=0.15 ATR14, inversion body >=45%, edge retest 1–15 bars. Risk distance from signal close using five-bar/zone extreme plus 0.25 ATR, minimum 0.5 ATR. Apply distance to next M1 open fill. Long ask to bid, short bid to ask. Stop first on ambiguous minute, 60% at 1R and 40% at 2R, stop +0.05R after confirmed TP1 at next M5 boundary. Close 15:55 NY. Require continuous active executable EURUSD from entry through close, report exclusions.\n\nPrimary H0 mean net R <=0, compare paired session R vs reversed direction at same time and distance. Assume 0.7 pip round trip fees plus 0.1 pip adverse market/stop slippage per fill. Stress double both and spread only. Require positive lower 95% bound for primary and paired advantage in validation, positive stress mean and positive development mean to advance. Circular five-session block bootstrap 5000 draws. Exploratory drop SMT, drop H1 retaining VWAP, replace IFVG by first aligned SMT+bias M5 close using swing stop. Compare daily including zeros. No isolated causal claims or rescue variants.",
+    "reproduction": "Python 3.12 pandas 2.2.3 numpy 2.3.5. Run python research/ict_ny/check.py and python research/ict_ny/study.py from private directory with restored EURUSD.zip and GBPUSD.zip. Inputs verified using restore_private_market_data_cache.py."
+  },
+  "tags": [
+    "smt",
+    "ifvg",
+    "ict",
+    "eurusd",
+    "gbpusd",
+    "htf"
+  ]
+}
