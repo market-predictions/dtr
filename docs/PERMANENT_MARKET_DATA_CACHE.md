@@ -4,6 +4,12 @@
 
 Before any strategy test, event study, cross-pair replication, data audit, or Dukascopy acquisition, read `AGENTS.md`, `REPOSITORY_CONTROL.md`, and `data/private_market_data_cache_registry.json`. Search and verify the cache first. Full historic reacquisition of registered data is prohibited.
 
+## When search only returns checksum files
+
+Use the connected owner account and open each registered pair folder directly with Google Drive list_folder_page. Follow next_page_token to exhaustion, including empty pages. Match exact part names and byte counts to the registry and check can_download. Fetch each listed URL as a raw file (download_raw_file=true, include_base64=false). Keep temporary download URLs private. Run the restore utility below to check each part and the assembled ZIP before use.
+
+On 2026-12-19 the same EURUSD parent query returned only two checksum files through search. Direct enumeration returned both checksums plus two application/octet-stream parts. All 22 expected parts across ten folders matched by name and size. EURUSD and GBPUSD passed all four part and both archive hashes. Search absence alone cannot establish deletion or authorize reacquisition.
+
 ## Canonical permanent location
 
 - Private Google Drive dataset folder: `FX_M1_BID_ASK_2015_2025_PLUS_2026YTD`
