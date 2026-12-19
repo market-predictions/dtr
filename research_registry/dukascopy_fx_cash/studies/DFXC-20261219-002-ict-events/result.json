@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "study_id": "DFXC-20261219-002-ict-events",
+  "scientific_disposition": "REJECT_NO_INCREMENTAL_VALUE",
+  "decision": "STOP_NO_PROMOTION",
+  "summary": "No 30-minute contrast cleared the seven-test gate. All seven net means were negative in both validation directions. No trading-model search.",
+  "primary_findings": [
+    "EURUSD validation A 281 pairs excess -0.697 pip, net -1.385. B 454 pairs excess -0.029, net -1.864.",
+    "C-G are overlapping conditional contrasts. D excess +0.435, interaction +2.150 with adjusted lower bound -2.024. All failed. No holdout or parameter search.",
+    "GBPUSD descriptive reversal of symbol roles also failed all seven gates."
+  ],
+  "limitations": [
+    "Reused validation years, 24 monthly clusters, retrospective greedy matching with residual imbalance possible. Partial active bars and hour measured in 12 observed bars. Control days may also contain events at other times.",
+    "Execution costs assumed. Event horizon only. No causal inference or TradingView replication."
+  ],
+  "evidence": [
+    {
+      "repository": "market-predictions/dtr",
+      "ref": "research/ict-ny-cache-audit",
+      "path": "research/ict_ny/event_results.txt",
+      "commit_sha": "bb7a943eb66bd36ffa5ce8d883f96f04abda016f"
+    }
+  ],
+  "holdout": {
+    "state_after": "UNOPENED",
+    "opened_in_this_study": false
+  },
+  "assurance": {
+    "status": "SELF_CHECK_ONLY"
+  }
+}
