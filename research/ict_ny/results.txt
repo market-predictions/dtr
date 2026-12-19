@@ -1,0 +1,55 @@
+Development
+Excluded {'full': 12, 'noH1': 14, 'noIFVG': 42, 'noSMT': 12}
+Sessions 1253
+full 382 {'spread': 0.0442, 'net': -0.0688, 'stress': -0.1881, 'reverse': -0.241} win 0.524 CI [-0.1767  0.0381] daily full minus model 0.0 [0. 0.]
+Paired advantage CI [-0.0346  0.3767]
+      size    mean
+year              
+2015    71  0.1715
+2016    71 -0.2351
+2017    80  0.0211
+2018    77 -0.1028
+2019    83 -0.1873
+noH1 444 {'spread': 0.0231, 'net': -0.0868, 'stress': -0.202, 'reverse': -0.1941} win 0.507 CI [-0.1895  0.0145] daily full minus model 0.00976 [-0.0061  0.0257]
+noIFVG 1174 {'spread': -0.004, 'net': -0.1353, 'stress': -0.27, 'reverse': -0.227} win 0.489 CI [-0.1942 -0.0753] daily full minus model 0.10542 [0.0485 0.1625]
+noSMT 428 {'spread': 0.0108, 'net': -0.1029, 'stress': -0.2221, 'reverse': -0.2176} win 0.509 CI [-0.2024 -0.0047] daily full minus model 0.01416 [0.0038 0.0247]
+Validation
+Excluded {'full': 28, 'noH1': 34, 'noIFVG': 84, 'noSMT': 35}
+Sessions 431
+full 111 {'spread': -0.0224, 'net': -0.1156, 'stress': -0.216, 'reverse': -0.1635} win 0.486 CI [-0.3036  0.0708] daily full minus model 0.0 [0. 0.]
+Paired advantage CI [-0.3259  0.4171]
+      size    mean
+year              
+2020    65 -0.1992
+2021    46  0.0024
+noH1 131 {'spread': -0.0994, 'net': -0.1873, 'stress': -0.2751, 'reverse': -0.0598} win 0.45 CI [-0.3572 -0.0176] daily full minus model 0.03097 [0.0075 0.0555]
+noIFVG 397 {'spread': -0.0066, 'net': -0.1444, 'stress': -0.2764, 'reverse': -0.1661} win 0.481 CI [-0.2561 -0.0293] daily full minus model 0.10585 [0.0054 0.2103]
+noSMT 128 {'spread': 0.0639, 'net': -0.0323, 'stress': -0.1346, 'reverse': -0.2236} win 0.523 CI [-0.2045  0.1436] daily full minus model -0.0202 [-0.0422  0.0013]
+Post hoc missing-minute sensitivity, next available quote with bar-count stop updates
+Development
+Excluded {'noIFVG': 2}
+Sessions 1294
+full 394 {'spread': 0.0308, 'net': -0.0855, 'stress': -0.2079, 'reverse': -0.2484} win 0.518 CI [-0.1913  0.0243] daily full minus model 0.0 [0. 0.]
+Paired advantage CI [-0.0415  0.3688]
+      size    mean
+year              
+2015    73  0.1364
+2016    76 -0.2810
+2017    81  0.0075
+2018    77 -0.1028
+2019    87 -0.1722
+noH1 458 {'spread': 0.0112, 'net': -0.1015, 'stress': -0.2195, 'reverse': -0.2004} win 0.502 CI [-0.2018  0.0016] daily full minus model 0.0099 [-0.0052  0.0249]
+noIFVG 1214 {'spread': -0.0058, 'net': -0.1397, 'stress': -0.2776, 'reverse': -0.2352} win 0.488 CI [-0.1953 -0.0823] daily full minus model 0.10505 [0.0474 0.1611]
+noSMT 440 {'spread': -0.0003, 'net': -0.1169, 'stress': -0.2389, 'reverse': -0.2248} win 0.505 CI [-0.2139 -0.0193] daily full minus model 0.01371 [0.0038 0.0248]
+Validation
+Excluded {'full': 1, 'noH1': 1, 'noIFVG': 1, 'noSMT': 1}
+Sessions 519
+full 138 {'spread': -0.0574, 'net': -0.1666, 'stress': -0.2699, 'reverse': -0.1271} win 0.464 CI [-0.3388  0.0005] daily full minus model 0.0 [0. 0.]
+Paired advantage CI [-0.3866  0.2875]
+      size    mean
+year              
+2020    67 -0.2254
+2021    71 -0.1112
+noH1 164 {'spread': -0.1674, 'net': -0.271, 'stress': -0.3647, 'reverse': 0.0044} win 0.409 CI [-0.4271 -0.1194] daily full minus model 0.04132 [0.0174 0.067 ]
+noIFVG 480 {'spread': -0.0306, 'net': -0.1686, 'stress': -0.3019, 'reverse': -0.1621} win 0.467 CI [-0.2688 -0.0683] daily full minus model 0.11164 [0.0171 0.2067]
+noSMT 162 {'spread': 0.0272, 'net': -0.0824, 'stress': -0.1869, 'reverse': -0.1866} win 0.5 CI [-0.2394  0.0713] daily full minus model -0.01858 [-0.0401  0.0019]
